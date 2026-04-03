@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8">
+        <title>Preservación de las orcas</title>
+        <!--Fuentes de Google para títulos y texto-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+        <script src="https://kit.fontawesome.com/ce56ab6dc0.js" crossorigin="anonymous"></script>
+        <!--Esto sirve para poder crear el CSS de forma externa
+        El reel es el tipo de documento, en este caso una hoja de estilo 
+        y el href es donde se encuenta-->
+        <link rel="stylesheet" href="./css/estilo.css">
+    </head>
+    <body>
+        <!--Menú de navegación-->
+        <nav>
+            <ul>
+                <li><a href="#historia"><strong>HISTORIA</strong></a></li>
+                <li><a href="#preservación"><strong>PRESERVACIÓN</strong></a></li>
+                <li><img src="./photos/logo_orca.png" alt="Foto logo" height="35"></li>
+                <li><a href="#multimedia"><strong>MULTIMEDIA</strong></a></li>
+                <li><a href="#contacto"><strong>CONTACTO</strong></a></li>
+            </ul>
+        </nav>
+        <article>
+            <section id="historia">
+                <!--Inicio primer bloque: HISTORIA-->
+                <h2>Historia</h2>
+                <div id="texto-historia">
+                    <p>Gracias al registro fósil podemos conocer la evolución de los cetáceos. El Pakicetus era un mamífero 
+                    cuadrúpedo con rasgos anfibios: ojos en lo alto del cráneo, huesos macizos para mantenerse en el agua y, 
+                    sobre todo, una bulla auditiva gruesa con foramen mandibular —presente también en cetáceos actuales— que 
+                    lo identifica como ballena primitiva. El Ambulocetus, con aspecto de cocodrilo, ya podía moverse en tierra 
+                    y agua. Los Basilosaurus presentaban la morfología de ballena moderna, diferenciándose solo en los dientes.</p><br>
+                    <p>Estos tres géneros forman los arqueocetos ("ballenas antiguas"), antecesores de los cetáceos actuales: 
+                    misticetos (con barbas) y odontocetos (con dientes).</p>
+                </div>
+                <div id="imagen-fondo"></div>
+            </section>
+            <!--Fin primer bloque: HISTORIA-->
+            <!--separador para gradiente entre secciones-->
+            <div class="separador"></div>
+            <!--Inicio segundo bloque: PRESERVACIÓN-->
+            <section class="preservación">
+                <h2>Preservación</h2>
+                <div class="cartas">
+                    <div class="carta">
+                        <div class="cabecero-cartas">
+                            <div id="fondo-casa"><i class="fa-brands fa-digital-ocean"></i></div>
+                            <p class="título-carta"><strong>El océano como hogar</strong></p>
+                            <div id="fondo-casa-texto"><h3>Hábitat</h3></div>
+                        </div>
+                        <div class="cuerpo-cartas">
+                            <p>Las orcas recorren miles de kilómetros siguiendo rutas ancestrales. Preservar sus océanos significa 
+                            proteger no solo su espacio, sino también su memoria colectiva y sus tradiciones de caza, transmitidas 
+                            de generación en generación.</p>
+                        </div>
+                    </div>
+
+                    <div class="carta">
+                        <div class="cabecero-cartas">
+                            <div id="fondo-linea"><i class="fa-solid fa-chart-line"></i></div>
+                            <p class="título-carta"><strong>Amenazas silenciosas</strong></p>
+                            <div id="fondo-linea-texto"><h3>Peligros</h3></div>
+                        </div>
+                        <div class="cuerpo-cartas">
+                            <p>La contaminación acústica de los barcos interrumpe su comunicación. Los residuos plásticos envenenan 
+                            sus presas. El cambio climático desplaza los cardúmenes de los que dependen. Cada amenaza actúa en silencio, 
+                            pero sus efectos se acumulan.</p>
+                        </div>
+                    </div>
+
+                    <div class="carta">
+                        <div class="cabecero-cartas">
+                            <div id="fondo-familia"><i class="fa-solid fa-hands-holding-child"></i></div>
+                            <p class="título-carta"><strong>Vínculos que duran toda la vida</strong></p>
+                            <div id="fondo-familia-texto"><h3>Familia</h3></div>
+                        </div>
+                        <div class="cuerpo-cartas">
+                            <p>Las orcas viven en grupos matrilineales donde la abuela lidera al clan durante décadas. Cuando una familia 
+                            pierde a sus miembros, pierde también su sabiduría acumulada. Proteger a cada individuo es proteger a toda una comunidad.</p>
+                        </div>
+                    </div>
+
+                    <div class="carta">
+                        <div class="cabecero-cartas">
+                            <div id="fondo-reloj"><i class="fa-regular fa-clock"></i></div>
+                            <p class="título-carta"><strong>Lo que podemos hacer</strong></p>
+                            <div id="fondo-reloj-texto"><h3>Acción</h3></div>
+                        </div>
+                        <div class="cuerpo-cartas">
+                            <p>Reducir el plástico, apoyar zonas marinas protegidas, elegir empresas pesqueras sostenibles. Cada decisión cotidiana resuena 
+                            en el océano. Las orcas no necesitan nuestra admiración: necesitan que actuemos.</p>
+                        </div>
+                </div>
+            </section>
+            <!--Subíndice: Misión-->
+            <section class="preservación">
+                <h4>Curiosidades</h4>
+                <div id="video">
+                    <iframe style="border: 0;" allow="fullscreen; picture-in-picture" allowfullscreen width="960" height="540" src="https://alugha.com/embed/web-player?v=e905f230-7806-11eb-ac9f-372ac7fdda57"></iframe>
+                </div>
+            </section>
+            <!--Fin del segundo bloque: Preservación-->
+            <!--separador para gradiente entre secciones-->
+            <div class="separador_2"></div>
+            <!--Inicio del tercer bloque: Multimedia-->
+            <section id="multimedia">
+                <h2>Multimedia</h2>
+                <!-- Contenedor principal del carrusel -->
+                <div class="carrusel">
+                    <!-- Tarjeta 1: atrás → 4, adelante → 2 -->
+                    <div class="item" id="item-1">
+                        <img src="./photos/multimedia1.jpg" alt="foto orca 1">
+                        <!-- .flechas agrupa los dos botones de navegación -->
+                        <div class="flechas">
+                            <!-- <a> es un enlace. href="#item-4" desplaza la página hasta el elemento con id="item-4" -->
+                            <!-- &#8592; es el código Unicode para el carácter ← -->
+                            <a href="#item-4">&#8592;</a>
+                            <!-- &#8594; es el código Unicode para el carácter → -->
+                            <a href="#item-2">&#8594;</a>
+                        </div>
+                    </div>
+                    <!-- Tarjeta 2: atrás → 1, adelante → 3 -->
+                    <div class="item" id="item-2">
+                        <img src="./photos/multimedia2.jpg" alt="foto orca 2">
+                        <div class="flechas">
+                            <a href="#item-1">&#8592;</a>
+                            <a href="#item-3">&#8594;</a>
+                        </div>
+                    </div>
+                    <!-- Tarjeta 3: atrás → 2, adelante → 4 -->
+                    <div class="item" id="item-3">
+                        <img src="./photos/multimedia3.jpg" alt="foto orca 3">
+                        <div class="flechas">
+                            <a href="#item-2">&#8592;</a>
+                            <a href="#item-4">&#8594;</a>
+                        </div>
+                    </div>
+                    <!-- Tarjeta 4: atrás → 3, adelante → 1 (cierra el ciclo) -->
+                    <div class="item" id="item-4">
+                        <img src="./photos/multimedia4.jpg" alt="foto orca 4">
+                        <div class="flechas">
+                            <a href="#item-3">&#8592;</a>
+                            <a href="#item-1">&#8594;</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!--Fin tercera sección: Multimedia-->
+            <!--separador para gradiente entre secciones-->
+            <div class="separador"></div>
+            <!--Inicio cuarta sección: Contacto-->
+            <section class="preservación">
+                <h2 id="contacto">Contacto</h2>
+                <form action="#">
+                    <div class="itemform">
+                        <label for="name">Nombre</label>
+                        <input type="text" id="name" name="name" minlength="2" maxlength="30" size="14" required>
+                    </div>
+                    <div class="itemform">
+                        <label for="empresa">Empresa</label>
+                        <input type="text" id="empresa" name="empresa" minlength="2" maxlength="60" size="14" required>
+                    </div>
+                    <div class="itemform">
+                        <label for="correo">Correo</label>
+                        <input type="email" id="correo" name="correo" minlength="2" maxlength="30" size="14" required>
+                    </div>
+                    <div class="itemform">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea name="mensaje" id="mensaje" cols="15" rows="7"></textarea>
+                    </div>
+                    <div class="itemform">
+                        <input type="submit" name="botón" value="CONTACTAR">
+                    </div>
+                </form>
+            </section>
+            <!--Fin cuarta sección: Contacto-->
+        </article>
+        <!--separador para gradiente entre secciones-->
+        <div class="separador_2"></div>
+        <!--Pie de página-->
+    <footer id="pie-pagina">
+        <img src="./photos/logo_orca.png" alt="Foto logo" height="35">
+    </footer>
+    </body>
+</html>

@@ -1,0 +1,304 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    
+    font-family:"Caveat", cursive; 
+    font-weight: 300;
+    font-style: normal;
+    font-size: 20px;
+    background-color: #08469E;
+    color:#CCFFFF   
+    }
+
+section{
+    padding-left: 100px;
+    padding-right: 0px;
+    padding-top: 40px;
+    padding-bottom: 0px;
+}
+
+h2{
+    font-family: "Dancing Script", cursive;
+    font-size: 30px;
+    color: whitesmoke;
+}
+/*-------------------------------------------------------------------------
+MARK: MENÚ NAVEGACIÓN
+------------------------------------------------------------------------*/
+
+body nav{
+    position: fixed;
+    z-index: 100; /* Se sitúa por encima de todo el resto de elementos */
+    width: 100%;
+    border-bottom: 2px solid blanchedalmond;
+    background-color: #B3FFFF;
+    padding: 7px;
+    text-align: center;
+    font-family: "Dancing Script", cursive;
+    font-size: 15px;
+}
+
+nav ul{
+   display: flex;
+   justify-content: space-around;
+   align-items: center;
+   list-style: none;
+}
+
+/*Para quitar el subrayado de los links*/
+
+nav ul li a{
+    text-decoration: none;
+}
+
+
+/* MARK:HISTORIA*/
+
+#historia {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* mitad texto, mitad imagen */
+}
+
+#historia h2{
+    align-content: center;
+}
+
+#texto-historia{
+    align-content:baseline;
+    padding-right: 126px; /*para que haya separación entre texto e imagen*/
+    text-align: justify;
+    line-height: 1.5; /* 1.5 veces el tamaño de la fuente */
+}
+
+/*imagen de fondo con ruta incorporada*/
+
+#imagen-fondo{
+    grid-column: 2 / 3;
+    grid-row: -1 / 3;
+    background-image: url('../photos/imagen_fondo_orca.png');
+    background-size: cover;
+    background-position: left center;
+    height: 400px;
+    margin-top: 70px;
+
+}
+
+/*SEPARADOR CON GRADIENTE DE COLOR */
+
+.separador {
+    height: 80px; /* ajusta la altura del degradado */
+    background: linear-gradient(to bottom, #08469E, whitesmoke);
+}
+
+/* MARK: PRESERVACIÓN */
+
+.preservación{
+    background-color: whitesmoke;
+    color: #08469E;
+    padding-bottom: 45px;
+}
+
+.preservación h2, h4{
+    color: #08469E;
+}
+
+h4{
+    font-family: "Dancing Script", cursive;
+    font-size: 28px;
+}
+
+/*grid para las cartas */
+
+.cartas{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 columnas iguales */
+    gap: 20px;
+    padding: 20px;
+}
+
+.cabecero-cartas{
+    display: grid;
+    align-items: center;
+    gap: 10px;
+    justify-content: start;
+    margin-top: 10px;
+}
+
+.título-carta{
+    grid-column: 2/2;
+    font-size: 20px;
+}
+.carta {
+    display: flex;
+    flex-direction: column; /* cabecero arriba, cuerpo abajo */
+    border: 2px solid #08469E;
+    border-radius: 5px;
+}
+
+.carta h3{
+    font-family: "Caveat", cursive;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+/*ponemos padding para que la letra no quede pegada
+a los márgenes*/
+
+.cuerpo-cartas p{
+    padding: 10px 10px 10px 10px;
+    text-align: justify;
+}
+
+/*color del fondo de los iconos y los títulos inferiores */
+
+#fondo-linea, #fondo-linea-texto{
+    background-color: #e7ecd3;
+    color: goldenrod;
+}
+
+#fondo-casa, #fondo-casa-texto{
+    background-color: #b9f0c3e7;
+    color: rgb(32, 218, 97);
+}
+
+#fondo-familia, #fondo-familia-texto{
+    background-color: #dcbdefe7;
+    color: rgb(126, 27, 206);
+}
+
+#fondo-reloj, #fondo-reloj-texto{
+    background-color: #adc8f4e7;
+    color: rgb(27, 117, 206);
+}
+
+/*especificaciones de las formas del fondo */
+
+#fondo-linea, #fondo-casa, #fondo-familia, #fondo-reloj {
+    font-size: 16px;
+    border-radius: 50%;
+    width: 34px; /*para el ancho del borde*/
+    height: 34px; /*para el ancho del borde*/
+    display: flex; /*para centrar el contenido dentro*/
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto; /* centra el círculo horizontalmente */
+}
+
+#fondo-linea-texto, #fondo-casa-texto, #fondo-familia-texto, #fondo-reloj-texto{
+    border-radius: 40%;
+    width: 57px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 5px;
+}
+
+/*MARK: MISIÓN*/
+
+.preservación #video {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+/*Segundo separador invertido para que coincidan los colores*/
+
+.separador_2 {
+    height: 80px; /* ajusta la altura del degradado */
+    background: linear-gradient(to bottom, whitesmoke, #08469E);
+}
+
+/* MARK: MULTIMEDIA */
+
+/*Idea cogida de codepen y adaptada a mi página con comentarios puestos a mano para poder entender el código */
+
+#multimedia h2{
+    margin-bottom: 40px;
+}
+
+/* Contenedor principal del carrusel */
+.carrusel {
+    border: 4px solid #08469E;
+    width: 100%;
+    max-width: 800px; /* Limita el ancho máximo */
+    height: 400px;
+    margin: 0 auto; /* Centra el carrusel en la página */
+    overflow: hidden; /*para que solo se vea una tarjeta a la vez */
+}
+
+/* Cada tarjeta individual del carrusel */
+.item {
+    border: 1px solid black;
+    height: 400px;
+    position: relative; /* Necesario para que .flechas se posicione respecto a .item */
+}
+
+/* Flechas de navegación superpuestas sobre la imagen */
+.flechas {
+    position: absolute; /* Se posiciona encima de la imagen */
+    top: 0;
+    height: 100%;
+    width: 95%;
+    display: flex;
+    justify-content: space-between; /* Flecha izquierda y derecha en extremos opuestos */
+    align-items: center; /* Centra las flechas verticalmente */
+    padding: 20px;
+}
+
+/* Estilos de los enlaces de navegación */
+.flechas a {
+    text-decoration: none; /* Elimina el subrayado por defecto de los enlaces */
+    font-size: 2rem;
+    color: white;
+}
+
+/* Imagen ocupa todo el espacio de su tarjeta */
+.item img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover; /* Recorta la imagen para que encaje sin deformarse */
+}
+
+/* FORMULARIO */
+
+#contacto{
+    margin-bottom: 45px;
+}
+
+.itemform{
+    display: grid;
+    grid-template-columns: 150px 350px;
+    gap: 13px;
+    justify-content: center;
+    padding: 5px;
+}
+
+.itemform label{
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.itemform input, .itemform textarea{
+    border: 15px;
+    border: 1px solid #000;
+}
+
+input[type="submit"]{
+    background-color: #08469E;
+    color: whitesmoke;
+    border-radius: 5px;
+    padding: 5px;
+    grid-column: 2/3;
+    justify-self: end;
+}
+
+/* MARK: PIE DE PÁGINA */
+
+#pie-pagina{
+    display: flex;
+    justify-content: center;
+}
